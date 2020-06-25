@@ -4,8 +4,11 @@ Welcome to the azure365 wiki!
 ## https://www.cloudou.net/windows-virtual-desktop/wvd010/
 * オートスケールを試す
 
+# マスター作成
 ## https://www.cloudou.net/windows-virtual-desktop/wvd005/
-* マスターイメージの管理方法が登場
+* マスターイメージの作成方法
+## https://www.cloudou.net/virtual-machines/vm015/
+* 共有イメージギャラリー（マスターの版数管理）
 
 # FSLogix
 ## https://cloudsteady.jp/post/9606/
