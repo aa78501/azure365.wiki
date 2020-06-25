@@ -4,27 +4,29 @@ Welcome to the azure365 wiki!
 ## https://www.cloudou.net/windows-virtual-desktop/wvd010/
 * オートスケールを試す
 
+## https://www.cloudou.net/windows-virtual-desktop/wvd005/
+* マスターイメージの管理方法が登場
+
 # FSLogix
 ## https://cloudsteady.jp/post/9606/
-VHDパス
-VHDの容量変更
+* VHDパス
+* VHDの容量変更
 ## https://cloudsteady.jp/post/18117/
-性能比較（バランスよい：NetApp 　価格最強：BLOB（HDD））※ほかの選択肢はない。。
+* 性能比較（バランスよい：NetApp 　価格最強：BLOB（HDD））※ほかの選択肢はない。。
 
 ## https://www.ether-zone.com/fslogix-cloud-cache-blob/
-BOLB接続情報を隠蔽する方法（GPOではなく、イメージに埋め込む）
+* BOLB接続情報を隠蔽する方法（GPOではなく、イメージに埋め込む）
 
 ## https://cloud.nissho-ele.co.jp/blog/fslogix/
-FSLogixの概要説明あり
+* FSLogixの概要説明あり
 
 # 性能分析
 ## https://cloud.nissho-ele.co.jp/vdiblog/wvd-management/
-収集したログの分析方法とか
+* 収集したログの分析方法とか
 
 # Teams
 ## https://cloud.nissho-ele.co.jp/vdiblog/wvd-with-optimized-teams/
 ## https://www.cloudou.net/windows-virtual-desktop/wvd017/
-Teamsの最適化効果、設定方法
-
+* Teamsの最適化効果、設定方法
 * 
 
