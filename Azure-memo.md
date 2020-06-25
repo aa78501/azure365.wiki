@@ -6,5 +6,5 @@ Welcome to the azure365 wiki!
 
 # FSLogix
 ## https://cloudsteady.jp/post/9606/
-VHDパス
-VHDの容量変更
+### VHDパス
+### VHDの容量変更
