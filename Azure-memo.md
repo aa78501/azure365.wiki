@@ -8,3 +8,20 @@ Welcome to the azure365 wiki!
 ## https://cloudsteady.jp/post/9606/
 VHDパス
 VHDの容量変更
+## https://cloudsteady.jp/post/18117/
+性能比較（バランスよい：NetApp 　価格最強：BLOB（HDD））※ほかの選択肢はない。。
+
+## https://www.ether-zone.com/fslogix-cloud-cache-blob/
+BOLB接続情報を隠蔽する方法（GPOではなく、イメージに埋め込む）
+
+## https://cloud.nissho-ele.co.jp/blog/fslogix/
+FSLogixの概要説明あり
+
+## https://cloud.nissho-ele.co.jp/vdiblog/wvd-management/
+収集したログの分析方法とか
+
+## https://cloud.nissho-ele.co.jp/vdiblog/wvd-with-optimized-teams/
+## https://www.cloudou.net/windows-virtual-desktop/wvd017/
+Teamsの最適化効果、設定方法
+
+
