@@ -2,7 +2,7 @@ Welcome to the azure365 wiki!
 
 # WVD
 ## https://www.cloudou.net/windows-virtual-desktop/wvd010/
-
+* オートスケールを試す
 
 # FSLogix
 ## https://cloudsteady.jp/post/9606/
@@ -17,11 +17,14 @@ BOLB接続情報を隠蔽する方法（GPOではなく、イメージに埋め�
 ## https://cloud.nissho-ele.co.jp/blog/fslogix/
 FSLogixの概要説明あり
 
+# 性能分析
 ## https://cloud.nissho-ele.co.jp/vdiblog/wvd-management/
 収集したログの分析方法とか
 
+# Teams
 ## https://cloud.nissho-ele.co.jp/vdiblog/wvd-with-optimized-teams/
 ## https://www.cloudou.net/windows-virtual-desktop/wvd017/
 Teamsの最適化効果、設定方法
 
+* 
 
