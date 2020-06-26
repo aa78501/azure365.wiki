@@ -31,10 +31,15 @@ Welcome to the azure365 wiki!
 ## https://cloud.nissho-ele.co.jp/vdiblog/wvd-with-optimized-teams/
 ## https://www.cloudou.net/windows-virtual-desktop/wvd017/
 * Teamsの最適化効果、設定方法
-* 
+
+# RDソフトウェア
+## https://docs.microsoft.com/ja-jp/azure/virtual-desktop/connect-windows-7-and-10 
+* ダウンロードURL（32/64bit）
 
 # 未解決
-## RDP/Web操作時のセキュリティ（コピペ、印刷、ドライブリダイレクト）
+## VDI操作時のセキュリティ（コピペ、印刷、ドライブリダイレクト）
+* Webブラウザ利用時
+* RDソフトウェア利用時
 ## VM停止時にセッションが残されると、当該ユーザがログインできない
 ## ウイルス対策（defenderの場合、脅威を把握できるか）
 
