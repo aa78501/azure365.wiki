@@ -36,6 +36,20 @@ Welcome to the azure365 wiki!
 ## https://docs.microsoft.com/ja-jp/azure/virtual-desktop/connect-windows-7-and-10 
 * ダウンロードURL（32/64bit）
 
+# RDの設定（プロパティ値）
+## https://docs.microsoft.com/ja-jp/windows-server/remote/remote-desktop-services/clients/rdp-files
+### デバイス リダイレクト
+* audiocapturemode:i:value　マイク
+* audiomode:i:value オーディオ
+* camerastoredirect:s:value　カメラ
+* devicestoredirect:s:value　USBデバイス
+* drivestoredirect:s:value　ローカル上のデバイス
+* redirectclipboard:i:value クリップボード
+* redirectprinters:i:value プリンタ
+* redirectsmartcards:i:value　スマートカード
+
+***
+
 # 未解決
 ## VDI操作時のセキュリティ（コピペ、印刷、ドライブリダイレクト）
 * Webブラウザ利用時
