@@ -51,6 +51,9 @@ Welcome to the azure365 wiki!
 # オートスケールっぽい動作
 ## https://www.cloudou.net/windows-virtual-desktop/wvd010/
 
+# Azureディスクの性能
+## https://labo.azpower.co.jp/2019/08/176
+
 ***
 
 # 未解決
