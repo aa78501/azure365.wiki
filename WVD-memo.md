@@ -48,6 +48,9 @@ Welcome to the azure365 wiki!
 * redirectprinters:i:value プリンタ
 * redirectsmartcards:i:value　スマートカード
 
+# オートスケールっぽい動作
+## https://www.cloudou.net/windows-virtual-desktop/wvd010/
+
 ***
 
 # 未解決
