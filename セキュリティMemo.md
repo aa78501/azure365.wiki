@@ -9,3 +9,6 @@
 ## https://www.cloudou.net/windows-virtual-desktop/wvd008/
 * WVDのテンプレート
 * ARMだとAgentインストール不要（確認要）
+
+# Azure Sntinel 
+## https://qiita.com/YoshiakiOi/items/87fad7e7bfef5056cd00
