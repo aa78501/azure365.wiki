@@ -12,3 +12,6 @@
 
 # Azure Sntinel 
 ## https://qiita.com/YoshiakiOi/items/87fad7e7bfef5056cd00
+
+# Just-in-Time
+## https://qiita.com/Shinya-Yamaguchi/items/58f35e861079f67cc583
