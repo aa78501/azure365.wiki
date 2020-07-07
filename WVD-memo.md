@@ -57,10 +57,10 @@ Welcome to the azure365 wiki!
 ***
 
 # 未解決
-## VDI操作時のセキュリティ（コピペ、印刷、ドライブリダイレクト）
-* Webブラウザ利用時
-* RDソフトウェア利用時
 ## VM停止時にセッションが残されると、当該ユーザがログインできない
 ## ウイルス対策（defenderの場合、脅威を把握できるか）
+* 把握できない。loganaliticsでログ分析で検知できるのではないか？
 
+# 古い情報
+## https://eventmarketing.blob.core.windows.net/decode2019-after/decode19_PDF_CD11.pdf
 
