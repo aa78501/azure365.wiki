@@ -1,6 +1,11 @@
 Welcome to the azure365 wiki!
 
 # WVD
+## https://rdweb.wvd.microsoft.com/arm/webclient
+* ログインURL(v2)
+## https://rdweb.wvd.microsoft.com/webclient
+* ログインURL(v1)
+
 ## https://www.cloudou.net/windows-virtual-desktop/wvd010/
 * オートスケールを試す
 
