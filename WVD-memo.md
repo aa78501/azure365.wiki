@@ -6,9 +6,6 @@ Welcome to the azure365 wiki!
 ## https://rdweb.wvd.microsoft.com/webclient
 * ログインURL(v1)
 
-## https://www.cloudou.net/windows-virtual-desktop/wvd010/
-* オートスケールを試す
-
 # マスター作成
 ## https://www.cloudou.net/windows-virtual-desktop/wvd005/
 * マスターイメージの作成方法
