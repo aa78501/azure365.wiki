@@ -16,3 +16,9 @@
 # Security Center 
 #Just-in-Time
 ## https://qiita.com/Shinya-Yamaguchi/items/58f35e861079f67cc583
+
+# 適応型アプリケーションの制御
+## https://docs.microsoft.com/ja-jp/learn/modules/design-monitoring-strategy-on-azure/4-security-center
+* ホワイトリスト制御できたり
+* ApplockerのVM版
+
