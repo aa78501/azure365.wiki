@@ -53,6 +53,10 @@ Welcome to the azure365 wiki!
 # オートスケールっぽい動作
 ## https://www.cloudou.net/windows-virtual-desktop/wvd010/
 
+## https://github.com/Greyt3ch/WVD-Spring2020-Scaling
+* wvdarm版
+
+
 # Azureディスクの性能
 ## https://labo.azpower.co.jp/2019/08/176
 
