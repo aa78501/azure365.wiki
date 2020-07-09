@@ -6,6 +6,4 @@ Welcome to the azure365 wiki!
 * http://aka.ms/emsblog/
 
 # Webinar Link
-* https://github.com/yusukekodama/PMActivities/blob/master/Webinar/Schedule.md
-
 * http://aka.ms/azureadwebinar
