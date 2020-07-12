@@ -56,6 +56,8 @@ Welcome to the azure365 wiki!
 ## https://github.com/Greyt3ch/WVD-Spring2020-Scaling
 * wvdarm版
 
+# オートスケールではなく、時刻起動・時刻停止
+## https://365cloud.jp/wvd%E3%82%92%E6%A5%AD%E5%8B%99%E6%99%82%E9%96%93%E4%B8%AD%E3%81%AE%E3%81%BF%E8%B5%B7%E5%8B%95%E3%81%95%E3%81%9B%E3%82%8B%EF%BC%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E8%87%AA/
 
 # Azureディスクの性能
 ## https://labo.azpower.co.jp/2019/08/176
